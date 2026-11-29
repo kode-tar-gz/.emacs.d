@@ -251,15 +251,15 @@
 (add-to-list 'default-frame-alist '(fullscreen . maximized))
 
 ;; ----- Font! -----
+(load-file (concat user-emacs-directory "font.el"))
+(set-face-attribute 'default nil
+		    :font kode-font-name
+		    :height kode-font-size)
 ;; remember to set font name and height in ~/.emacs.d/font.el file. example:
 ;; (setq kode-font-size 150)
 ;; (setq kode-font-name "Hack")
 ;; Bitmap font that I like: GohuFont
 ;; Vector font that I like: Hack
-(load-file (concat user-emacs-directory "font.el"))
-(set-face-attribute 'default nil
-		    :font kode-font-name
-		    :height kode-font-size)
 
 ;; ----- Other small graphical details -----
 (setq inhibit-startup-screen t)
