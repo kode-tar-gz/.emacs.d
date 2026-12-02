@@ -103,6 +103,7 @@
 (define-key kode-mode-map (kbd "C-c C-t")   'transpose-words)
 (define-key kode-mode-map (kbd "C-c C-f")   'find-file-at-point)
 (define-key kode-mode-map (kbd "C-c C-d")   'my-dired-at-point)
+(define-key kode-mode-map (kbd "C-c C-S-d") 'delete-trailing-whitespace)
 (define-key kode-mode-map (kbd "C-x C-d")   'ido-dired)
 (define-key kode-mode-map (kbd "C-x C-h")   'previous-buffer)
 (define-key kode-mode-map (kbd "C-x C-l")   'next-buffer)
